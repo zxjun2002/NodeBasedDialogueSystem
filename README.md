@@ -1,7 +1,8 @@
 # NodeBasedDialogueSystem
 
 #### 介绍
-https://github.com/merpheus-dev/NodeBasedDialogueSystem基于该对话系统进行魔改修复
+https://github.com/merpheus-dev/NodeBasedDialogueSystem
+基于该对话系统进行魔改修复，一些save问题还有删除问题
 
 #### 软件架构
 软件架构说明
