@@ -126,18 +126,6 @@ namespace Subtegral.DialogueSystem.Runtime
 ```
 3.Blackboard：用于存储一些公用的变量，比如将名字插入文本中
 
-#### 安装教程
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
 #### 参与贡献
 
 1.  Fork 本仓库
