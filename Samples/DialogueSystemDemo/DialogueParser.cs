@@ -12,7 +12,7 @@ namespace Subtegral.DialogueSystem.Runtime
     public class DialogueParser : MonoBehaviour
     {
         // 引用的对话容器，包含对话节点和链接信息。
-        [SerializeField] private DialogueContainer dialogue;
+        [SerializeField] private ScriptableObject dialogueasset;
 
         // 用于显示对话内容的 TextMeshPro UI 元素。
         [SerializeField] private TextMeshProUGUI dialogueText;
@@ -25,9 +25,13 @@ namespace Subtegral.DialogueSystem.Runtime
 
         // 选项按钮的容器，按钮会作为其子对象生成。
         [SerializeField] private Transform buttonContainer;
+        
+        private DialogueContainer dialogue;
 
         private void Start()
         {
+            //生成一份复制，防止更改源对话数据
+            dialogue = (DialogueContainer)Instantiate(dialogueasset);
             // dialogue.SetValue("Name","蔡徐坤");
             // 获取对话的入口节点（Entrypoint），即对话的开始点。
             var narrativeData = dialogue.NodeLinks.First(); // 找到第一个链接，通常是入口节点。

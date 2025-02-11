@@ -416,7 +416,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37ccaca0d7c48634d8e70996696a3c4d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  dialogue: {fileID: 11400000, guid: 15caf813109caad4eb403e5212af5bc1, type: 2}
+  dialogueasset: {fileID: 11400000, guid: 15caf813109caad4eb403e5212af5bc1, type: 2}
   dialogueText: {fileID: 1818617936}
   titleText: {fileID: 1660097787}
   choicePrefab: {fileID: 3102500559854669817, guid: f77c89383fd59cd47a1921c9684d4122,
